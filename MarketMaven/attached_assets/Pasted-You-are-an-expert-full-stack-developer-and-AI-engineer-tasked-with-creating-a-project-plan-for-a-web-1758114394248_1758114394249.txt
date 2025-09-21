@@ -1,0 +1,69 @@
+You are an expert full-stack developer and AI engineer tasked with creating a project plan for a web application to be built on Replit.
+
+Project Vision: "Finance Assistant AI" — A web app designed to make finance accessible. It will serve as a hub where users can track market data, stay informed with news, learn financial concepts, explore products, and interact with an AI agent for personalized explanations.
+
+Here is a detailed breakdown of the required features and content:
+
+1. Core Features & Data Sources:
+
+Stock Prices:
+
+Functionality: Allow users to enter a stock ticker to see its live price, a simple 1D chart, and 1W/1M performance metrics. Include sections for "Top Gainers & Losers" and a feature to compare two stocks side-by-side.
+
+Data Source: Use the yfinance library for free stock market data.
+
+Key Insights to Display: Current Price, % Change, Market Cap, 52-week high/low.
+
+Latest Financial News:
+
+Functionality: Display the top 5-10 financial news headlines. Clicking a headline should redirect to the original article. Include an AI-powered "Quick Summary" button for each article.
+
+Data Source: Use APIs like NewsAPI, or alternatively, Google Finance RSS feeds.
+
+Basic Finance Explanations:
+
+Functionality: Create a glossary of common financial terms (e.g., Mutual Fund, Inflation, SIP, ROI). Implement an AI-powered Q&A feature that can provide simple, example-based explanations tailored to a beginner's level (e.g., "Explain SIP like I’m 15 years old").
+
+Financial Products Explorer:
+
+Functionality: Create dedicated sections explaining different financial products like SIPs, Fixed Deposits (FDs), Insurance (Life, Health), and the differences between Stocks, Mutual Funds, and ETFs. Use clear tables and comparison charts (e.g., FD vs. SIP returns).
+
+2. Website Structure & Tech Stack:
+
+Platform: Replit
+
+Backend: Python (with Flask) or Node.js
+
+Frontend: HTML, CSS, JavaScript
+
+Homepage: A welcoming landing page with a clear value proposition and an integrated AI chatbot.
+
+Navigation Bar: Home, Stock Prices, News, Finance Glossary, Products, AI Assistant.
+
+3. Engagement & Extra Features (Optional but Desired):
+
+AI Agent Chat: A persistent chat interface where users can ask any finance-related question.
+
+Basic Portfolio Tracker: Allow users to enter a list of stocks they own to see the total current value.
+
+Finance Quiz/Game: A simple "Guess the Term" game to make learning fun.
+
+Your Task & Crucial Decision:
+
+Before generating the project plan, you must first make a strategic recommendation. The project can follow one of two primary directions:
+
+Direction A: Practical & Live Data Focus. This approach prioritizes real-time information. The MVP would heavily feature the Stock Prices and Financial News sections, requiring robust API integration from day one. The educational content would be secondary.
+
+Direction B: Educational Focus. This approach prioritizes learning and understanding. The MVP would focus on building out the high-quality Finance Explanations, Glossary, and Product Explorer sections. The AI agent's primary role would be educational. Live data features would be simplified or added in a later phase.
+
+Based on all the information above, please provide the following:
+
+Choose a Direction: State whether you recommend Direction A or Direction B for the initial build (MVP). Justify your choice by considering factors like user acquisition, technical complexity, API dependency, and overall value proposition for a new user. A hybrid approach is also acceptable if you can justify it clearly.
+
+Develop a Step-by-Step Project Roadmap: Based on your chosen direction, outline the key development steps from project setup to deployment.
+
+Recommend a Specific Tech Stack: Choose between Python/Flask or Node.js and explain why it's a better fit for this project on Replit. List any key libraries needed (e.g., yfinance, requests, openai).
+
+Outline the File Structure: Provide a simple, clear file and folder structure for the Replit project (e.g., /static/style.css, /templates/index.html, app.py).
+
+Generate Starter Code: Provide starter code for the main backend file (app.py or index.js) and the main frontend file (index.html) that sets up the basic homepage, navigation bar, and a placeholder for the first feature you would build.
